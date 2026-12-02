@@ -6,11 +6,23 @@
 <title>Raúl Rodríguez Flores | Diseñador gráfico y editor de video</title>
 <meta name="description" content="Portafolio de Raúl Rodríguez Flores: edición de video, motion graphics y producción audiovisual.">
 <meta name="theme-color" content="#000000">
-<style>body { margin: 0; }</style>
-</head>
-<body>
+<meta name="author" content="Raúl Rodríguez Flores">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23000'/%3E%3Ctext x='32' y='43' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='30' text-anchor='middle' fill='%236bb6ea'%3ERR%3C/text%3E%3C/svg%3E">
+<link rel="canonical" href="https://TU-DOMINIO.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Raúl Rodríguez Flores | Diseñador gráfico y editor de video">
+<meta property="og:description" content="Edición de video, motion graphics y producción audiovisual: podcasts, documentales y video institucional.">
+<meta property="og:url" content="https://TU-DOMINIO.com/">
+<meta property="og:image" content="https://TU-DOMINIO.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Raúl Rodríguez Flores","jobTitle":"Diseñador gráfico y editor de video","email":"mailto:raul261007@gmail.com","telephone":"+524444911610","url":"https://TU-DOMINIO.com/","alumniOf":"Universidad Autónoma de San Luis Potosí","knowsAbout":["Edición de video","Motion graphics","Producción audiovisual","Diseño gráfico"]}</script>
 <script>document.documentElement.className += ' js';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://i.ytimg.com">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -32,6 +44,49 @@
   a { color: var(--blue); font-weight: 500; }
   a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid var(--sky); outline-offset: 3px; }
   [id] { scroll-margin-top: 70px; }
+
+
+  /* Mejoras */
+  .skip { position: absolute; left: 12px; top: -60px; z-index: 20; background: var(--sky); color: #000; padding: 10px 16px; font-weight: 700; text-decoration: none; transition: top .2s; }
+  .skip:focus { top: 12px; }
+  nav { transition: box-shadow .25s; }
+  nav.scrolled { box-shadow: 0 2px 14px rgba(0,0,0,.14); }
+  .about .lead { font-size: clamp(19px, 2.4vw, 23px); line-height: 1.5; font-weight: 500; max-width: 34em; margin-bottom: 14px; }
+  .about .video { margin-top: 32px; }
+  .btn.ghost { border-color: #6b7380; color: #d7dde5; }
+  .contact .btn { margin-top: 18px; }
+  /* Portadas para los podcasts (no tienen miniatura en YouTube) */
+  .facade:not([data-thumb]) { background: linear-gradient(155deg, var(--blue) 0%, #0b2233 62%, #000 100%); }
+  .facade:not([data-thumb])::after { content: ""; position: absolute; left: 16px; right: 16px; top: 22%; height: 34%;
+    background: repeating-linear-gradient(90deg, rgba(107,182,234,.55) 0 5px, transparent 5px 14px);
+    -webkit-mask: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent); mask: linear-gradient(90deg, transparent, #000 20%, #000 80%, transparent); opacity: .5; }
+  .facade:not([data-thumb]) .play { top: 40%; z-index: 1; }
+  .facade:not([data-thumb]) .ft { font: 800 clamp(17px, 2.2vw, 22px)/1.15 var(--display); z-index: 1; }
+  .reel .vert .facade:not([data-thumb])::after { top: 30%; height: 24%; }
+  .card h3 a, .tt-link { text-underline-offset: 3px; }
+
+
+  /* Fotografía */
+  .photos { background: var(--ink); color: #fff; }
+  .photos .intro { color: #d7dde5; margin-bottom: 32px; }
+  .strip { display: flex; gap: 14px; list-style: none; margin: 0; padding: 0 0 4px; position: relative; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+  .strip::-webkit-scrollbar { display: none; }
+  .strip:focus-visible { outline: 3px solid var(--sky); outline-offset: 4px; }
+  .slide { flex: 0 0 auto; height: clamp(300px, 62vh, 540px); scroll-snap-align: start; background: #111; }
+  .slide img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .car-ui { display: flex; align-items: center; gap: 12px; margin-top: 22px; }
+  .car-count { font: 700 15px var(--body); min-width: 64px; color: #d7dde5; }
+  .car-track { flex: 1; height: 6px; background: #2b313a; position: relative; margin-right: 8px; }
+  .car-fill { height: 100%; width: 0; background: var(--sky); position: relative; transition: width .35s cubic-bezier(.2,.8,.2,1); }
+  .car-fill::after { content: ""; position: absolute; right: -2px; top: -6px; width: 4px; height: 18px; background: #fff; }
+  .car-btn { width: 52px; height: 52px; border: 2px solid #fff; background: transparent; color: #fff; font: 400 32px/1 var(--body); cursor: pointer; display: grid; place-items: center; padding: 0 0 4px; transition: background .2s, color .2s, opacity .2s; }
+  .car-btn:hover:not(:disabled) { background: #fff; color: #000; }
+  .car-btn:disabled { opacity: .3; cursor: default; }
+  @media (max-width: 760px) {
+    .slide { height: auto; width: min(86vw, 420px); }
+    .car-btn { width: 46px; height: 46px; }
+    nav ul { flex: 1; min-width: 0; overflow-x: auto; scrollbar-width: none; white-space: nowrap; }
+  }
 
   /* Navegación como línea de tiempo */
   nav { position: sticky; top: 0; z-index: 10; background: var(--paper); }
@@ -169,13 +224,17 @@
     * { transition: none !important; }
   }
 </style>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
 
 <nav aria-label="Secciones">
   <div class="wrap">
     <a class="mark" href="#inicio" aria-label="Inicio"><span class="logo" role="img" aria-label="Logo de Raúl Rodríguez Flores"></span></a>
     <ul>
-      <li><a href="#trabajo">Trabajo</a></li>
       <li><a href="#experiencia">Experiencia</a></li>
+      <li><a href="#trabajo">Trabajo</a></li>
+      <li><a href="#fotografia">Fotografía</a></li>
       <li><a href="#habilidades">Habilidades</a></li>
       <li><a href="#contacto">Contacto</a></li>
     </ul>
@@ -193,6 +252,7 @@
     <div class="cta">
       <a class="btn main" href="#trabajo">Ver mi trabajo</a>
       <a class="btn" href="#contacto">Contacto</a>
+      <a class="btn ghost" href="Raul-Rodriguez-Flores-CV.pdf" download>Descargar CV</a>
     </div>
     </div>
     <div class="logo hero-logo" role="img" aria-label="Logo de Raúl Rodríguez Flores"></div>
@@ -201,17 +261,66 @@
   </div>
 </header>
 
+<main id="main">
 <section class="block about">
   <div class="wrap">
     <h2 class="wipe">Sobre mí</h2>
-    <div class="video"><iframe src="https://www.youtube.com/embed/AiRsoJeDdK0" title="Video de presentación de Raúl Rodríguez Flores" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+    <p class="lead">Soy diseñador gráfico y trabajo el video de principio a fin: grabo, edito y animo.</p>
+    <p>Desde 2023 produzco podcasts, videos institucionales y reels para la UASLP, y los publico en YouTube, redes sociales y televisión. Desde 2026 también edito, a distancia, para clientes internacionales.</p>
+    <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/AiRsoJeDdK0" referrerpolicy="strict-origin-when-cross-origin" title="Video de presentación de Raúl Rodríguez Flores" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
   </div>
 </section>
 
-<section class="block" id="trabajo" style="padding-top:0">
+<section class="block jobs" id="experiencia">
+  <div class="wrap">
+    <h2 class="wipe">Experiencia</h2>
+
+    <details class="job" open>
+      <summary>
+        <div class="date">Feb 2026 – actualidad</div>
+        <div><h3>Editor de video freelance</h3><div class="place">Remote Latinos</div></div>
+      </summary>
+      <div class="job-body">
+        <ul>
+          <li>Edito video para clientes internacionales: contenido para redes sociales, piezas digitales y formatos comerciales.</li>
+          <li>Entrego versiones verticales y horizontales con motion graphics, subtítulos, transiciones y efectos que ayudan a retener a la audiencia.</li>
+          <li>Adapto la edición a la identidad y a los lineamientos de cada cliente.</li>
+          <li>Trabajo a distancia con productores y equipos multidisciplinarios, y dejo el material audiovisual organizado para que todos puedan usarlo.</li>
+        </ul>
+      </div>
+    </details>
+
+    <details class="job" open>
+      <summary>
+        <div class="date">Sep 2023 – Feb 2026</div>
+        <div><h3>Producción multimedia y comunicación visual</h3><div class="place">Departamento de Comunicación e Imagen, UASLP</div></div>
+      </summary>
+      <div class="job-body">
+        <ul>
+          <li>Edité y publiqué video para TikTok, Instagram, YouTube y Facebook, además de podcasts y transmisiones para televisión.</li>
+          <li>Cubrí eventos institucionales y académicos como camarógrafo y fotógrafo.</li>
+          <li>Creé motion graphics y animaciones en After Effects, y edité en Premiere Pro.</li>
+          <li>Operé la cabina de transmisiones en vivo para televisión y plataformas digitales.</li>
+          <li>Diseñé publicaciones y materiales gráficos para redes sociales.</li>
+          <li>Edité y actualicé el sitio web oficial de la universidad en WordPress.</li>
+        </ul>
+      </div>
+    </details>
+
+    <div class="study">
+      <div class="date">Formación</div>
+      <div>
+        <p><strong>Licenciatura en Diseño Gráfico</strong><br>Universidad Autónoma de San Luis Potosí</p>
+        <p><strong>Inglés</strong><br>Nivel profesional de trabajo</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="trabajo">
   <div class="wrap">
     <h2 class="wipe">Trabajo destacado</h2>
-    <div class="tabs" role="group" aria-label="Filtrar trabajo">
+    <div class="tabs" role="group" aria-label="Filtrar trabajo" aria-controls="trabajo">
       <button class="tab" data-f="todo" aria-pressed="true">Todo</button>
       <button class="tab" data-f="podcast" aria-pressed="false">Podcasts</button>
       <button class="tab" data-f="documental" aria-pressed="false">Documental</button>
@@ -221,48 +330,48 @@
 
     <div class="grid">
       <article class="card" data-cat="documental">
-        <div class="video"><button class="facade" data-src="https://www.youtube.com/embed/FB2X6ygHzOE?autoplay=1" data-title="La UASLP al rescate de las cactáceas" data-thumb="https://i.ytimg.com/vi/FB2X6ygHzOE/hqdefault.jpg" aria-label="Reproducir La UASLP al rescate de las cactáceas"><span class="play"></span></button></div>
+        <div class="video"><button class="facade" data-src="https://www.youtube-nocookie.com/embed/FB2X6ygHzOE?autoplay=1" data-title="La UASLP al rescate de las cactáceas" data-thumb="https://i.ytimg.com/vi/FB2X6ygHzOE/hqdefault.jpg" aria-label="Reproducir La UASLP al rescate de las cactáceas"><span class="play"></span></button></div>
         <h3>La UASLP al rescate de las cactáceas</h3>
         <div class="meta">Cámaras y motion graphics</div>
         <p>Minidocumental sobre la conservación de cactáceas, producido para la UASLP.</p>
       </article>
 
       <article class="card" data-cat="podcast">
-        <div class="video"><button class="facade" data-src="https://www.youtube.com/embed/videoseries?list=PLDj-kEL9zTlO_wifwnw3dEEkzFR81ju_B&autoplay=1" data-title="Las voces del Agua" aria-label="Reproducir Las voces del Agua"><span class="play"></span><span class="ft">Las voces del Agua</span></button></div>
+        <div class="video"><button class="facade" data-src="https://www.youtube-nocookie.com/embed/videoseries?list=PLDj-kEL9zTlO_wifwnw3dEEkzFR81ju_B&autoplay=1" data-title="Las voces del Agua" aria-label="Reproducir Las voces del Agua"><span class="play"></span><span class="ft">Las voces del Agua</span></button></div>
         <h3>Las voces del Agua</h3>
-        <div class="meta">Producción completa hasta el episodio 12</div>
-        <p>Podcast de la UASLP sobre problemáticas del agua. Manejé cámaras y micrófonos en la grabación, edité episodios completos y reels, y los publiqué en YouTube y televisión.</p>
+        <div class="meta">Producción completa, hasta el episodio 12</div>
+        <p>Podcast de la UASLP sobre los problemas del agua. Me encargué de la grabación con cámaras y micrófonos, edité los episodios completos y sus reels, y los publiqué en YouTube y televisión.</p>
       </article>
 
       <article class="card" data-cat="podcast">
-        <div class="video"><button class="facade" data-src="https://www.youtube.com/embed/videoseries?list=PLDj-kEL9zTlPz0DFCN2U5O2gII5JXDiKc&autoplay=1" data-title="Innova-T" aria-label="Reproducir Innova-T"><span class="play"></span><span class="ft">Innova-T</span></button></div>
+        <div class="video"><button class="facade" data-src="https://www.youtube-nocookie.com/embed/videoseries?list=PLDj-kEL9zTlPz0DFCN2U5O2gII5JXDiKc&autoplay=1" data-title="Innova-T" aria-label="Reproducir Innova-T"><span class="play"></span><span class="ft">Innova-T</span></button></div>
         <h3>Innova-T</h3>
         <div class="meta">Edición y cápsulas de Primera Línea</div>
-        <p>Podcast de la UASLP. Edité episodios y participé en las cápsulas de Primera Línea, incluida “El Semillero”, del episodio 125 hasta su cierre en el 168.</p>
+        <p>Podcast de la UASLP. Edité episodios y participé en las cápsulas de Primera Línea, incluida “El Semillero”, desde el episodio 125 hasta su cierre en el 168.</p>
       </article>
     </div>
 
     <div class="grid grid4v">
       <article class="card" data-cat="videos">
-        <div class="video"><button class="facade" data-src="https://www.youtube.com/embed/Es-FhfVDSWs?autoplay=1" data-title="¿Sabes qué es la huella plástica?" data-thumb="https://i.ytimg.com/vi/Es-FhfVDSWs/hqdefault.jpg" aria-label="Reproducir ¿Sabes qué es la huella plástica?"><span class="play"></span></button></div>
+        <div class="video"><button class="facade" data-src="https://www.youtube-nocookie.com/embed/Es-FhfVDSWs?autoplay=1" data-title="¿Sabes qué es la huella plástica?" data-thumb="https://i.ytimg.com/vi/Es-FhfVDSWs/hqdefault.jpg" aria-label="Reproducir ¿Sabes qué es la huella plástica?"><span class="play"></span></button></div>
         <h3>¿Sabes qué es la huella plástica?</h3>
         <div class="meta">Video para la UASLP</div>
         <p>Video de divulgación sobre la huella plástica y cómo reducirla con hábitos cotidianos.</p>
       </article>
       <article class="card" data-cat="videos">
-        <div class="video"><button class="facade" data-src="https://www.youtube.com/embed/kxMvlKuRwBk?autoplay=1" data-title="¿Por qué nos enferma el aire que respiramos?" data-thumb="https://i.ytimg.com/vi/kxMvlKuRwBk/hqdefault.jpg" aria-label="Reproducir ¿Por qué nos enferma el aire que respiramos?"><span class="play"></span></button></div>
+        <div class="video"><button class="facade" data-src="https://www.youtube-nocookie.com/embed/kxMvlKuRwBk?autoplay=1" data-title="¿Por qué nos enferma el aire que respiramos?" data-thumb="https://i.ytimg.com/vi/kxMvlKuRwBk/hqdefault.jpg" aria-label="Reproducir ¿Por qué nos enferma el aire que respiramos?"><span class="play"></span></button></div>
         <h3>¿Por qué nos enferma el aire que respiramos?</h3>
         <div class="meta">Video para la UASLP</div>
-        <p>Video sobre la calidad del aire, su efecto en la salud y la necesidad de regulaciones ambientales.</p>
+        <p>Video sobre la calidad del aire, cómo afecta a la salud y por qué hacen falta regulaciones ambientales.</p>
       </article>
       <article class="card" data-cat="videos">
-        <div class="video"><button class="facade" data-src="https://www.youtube.com/embed/qzL19aowgDU?autoplay=1&start=230" data-title="Transforma tu mundo desde el campus Salinas" data-thumb="https://i.ytimg.com/vi/qzL19aowgDU/hqdefault.jpg" aria-label="Reproducir Transforma tu mundo desde el campus Salinas"><span class="play"></span></button></div>
+        <div class="video"><button class="facade" data-src="https://www.youtube-nocookie.com/embed/qzL19aowgDU?autoplay=1&start=230" data-title="Transforma tu mundo desde el campus Salinas" data-thumb="https://i.ytimg.com/vi/qzL19aowgDU/hqdefault.jpg" aria-label="Reproducir Transforma tu mundo desde el campus Salinas"><span class="play"></span></button></div>
         <h3>Transforma tu mundo desde el campus Salinas</h3>
         <div class="meta">Video para la UASLP</div>
         <p>Presentación del campus Salinas y sus cuatro programas educativos.</p>
       </article>
       <article class="card" data-cat="videos">
-        <div class="video"><button class="facade" data-src="https://www.youtube.com/embed/q1SBB3aheRg?autoplay=1" data-title="Informe de Actividades 2023 · UASLP" data-thumb="https://i.ytimg.com/vi/q1SBB3aheRg/hqdefault.jpg" aria-label="Reproducir Informe de Actividades 2023 · UASLP"><span class="play"></span></button></div>
+        <div class="video"><button class="facade" data-src="https://www.youtube-nocookie.com/embed/q1SBB3aheRg?autoplay=1" data-title="Informe de Actividades 2023 · UASLP" data-thumb="https://i.ytimg.com/vi/q1SBB3aheRg/hqdefault.jpg" aria-label="Reproducir Informe de Actividades 2023 · UASLP"><span class="play"></span></button></div>
         <h3>Informe de Actividades 2023 · UASLP</h3>
         <div class="meta">Video para la UASLP</div>
         <p>Video del Cuarto Informe de Actividades del rector de la UASLP ante el Consejo Directivo Universitario.</p>
@@ -272,7 +381,7 @@
     <div data-cat="reels">
       <div class="reels-head">
         <h3>Reels de TikTok</h3>
-        <p>Videos verticales de la cuenta oficial de la UASLP (@la.uaslp), incluidos los de su tienda Unimania: promoción de ropa y productos, y difusión de eventos culturales. Desliza para ver más.</p>
+        <p>Videos verticales para la cuenta oficial de la UASLP (@la.uaslp), incluida su tienda Unimania: promoción de ropa y productos, y difusión de eventos culturales. Desliza para ver más.</p>
       </div>
       <div class="reels">
         <div class="reel" data-url="https://www.tiktok.com/@la.uaslp/video/7577545936256224523"><div class="vert"><button class="facade" data-src="https://www.tiktok.com/player/v1/7577545936256224523?autoplay=1" data-title="Reel de TikTok" aria-label="Reproducir reel"><span class="play"></span></button></div><div class="rt">Reel de @la.uaslp</div><a class="tt-link" href="https://www.tiktok.com/@la.uaslp/video/7577545936256224523" target="_blank" rel="noopener">Abrir en TikTok</a></div>
@@ -289,48 +398,33 @@
   </div>
 </section>
 
-<section class="block jobs" id="experiencia">
+<section class="block photos" id="fotografia">
   <div class="wrap">
-    <h2 class="wipe">Experiencia</h2>
-
-    <details class="job" open>
-      <summary>
-        <div class="date">Feb 2026 – actualidad</div>
-        <div><h3>Editor de video freelance</h3><div class="place">Remote Latinos</div></div>
-      </summary>
-      <div class="job-body">
-        <ul>
-          <li>Edito video para proyectos remotos de clientes internacionales: redes sociales, contenido digital y formatos comerciales.</li>
-          <li>Entrego versiones verticales y horizontales con motion graphics, subtítulos, transiciones y efectos que mejoran la retención.</li>
-          <li>Adapto el estilo de edición al branding y a los lineamientos de cada cliente.</li>
-          <li>Organizo el material audiovisual para flujos de trabajo remotos, en coordinación con productores y equipos multidisciplinarios.</li>
-        </ul>
-      </div>
-    </details>
-
-    <details class="job" open>
-      <summary>
-        <div class="date">Sep 2023 – Feb 2026</div>
-        <div><h3>Producción multimedia y comunicación visual</h3><div class="place">Departamento de Comunicación e Imagen, UASLP</div></div>
-      </summary>
-      <div class="job-body">
-        <ul>
-          <li>Edité y publiqué video para TikTok, Instagram, YouTube y Facebook, además de podcasts y transmisiones para televisión.</li>
-          <li>Cubrí eventos institucionales y académicos como camarógrafo y fotógrafo.</li>
-          <li>Creé motion graphics y animación con After Effects, y edité con Premiere Pro.</li>
-          <li>Operé la cabina en transmisiones en vivo para televisión y plataformas digitales.</li>
-          <li>Diseñé publicaciones y materiales gráficos para redes sociales.</li>
-          <li>Edité y actualicé la página oficial de la universidad en WordPress.</li>
-        </ul>
-      </div>
-    </details>
-
-    <div class="study">
-      <div class="date">Formación</div>
-      <div>
-        <p><strong>Licenciatura en Diseño Gráfico</strong><br>Universidad Autónoma de San Luis Potosí</p>
-        <p><strong>Inglés</strong><br>Nivel profesional de trabajo</p>
-      </div>
+    <h2 class="wipe">Fotografía</h2>
+    <p class="intro">Fotografías que tomé en el 41 Medio Maratón UASLP 2025, en las rutas de 10 y 21 km. Desliza o usa las flechas para ver más.</p>
+    <div class="carousel" role="region" aria-roledescription="carrusel" aria-label="Fotos del Medio Maratón UASLP 2025">
+    <ul class="strip" id="strip" tabindex="0" aria-label="Fotos">
+      <li class="slide" style="aspect-ratio:1066/1600"><img src="fotos/medio-maraton-01.jpg" alt="Corredor disfrazado de Superman con capa y pulgar arriba" width="1066" height="1600" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-03.jpg" alt="Corredor celebrando con los brazos en alto en plena calle" width="1600" height="1066" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-06.jpg" alt="Dos participantes de 10 km con rodajas de limón en la mano" width="1600" height="1066" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-11.jpg" alt="Corredor sonriendo y haciendo la señal de paz" width="1600" height="1066" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-13.jpg" alt="Corredora sonriendo cerca de una mesa de hidratación" width="1600" height="1066" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1200/1600"><img src="fotos/medio-maraton-05.jpg" alt="Corredora de 10 km con diadema rosa y pulgar arriba" width="1200" height="1600" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-04.jpg" alt="Corredora del 21 km sonriendo entre otros participantes" width="1600" height="1066" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-07.jpg" alt="Corredor con los brazos abiertos a mitad de la ruta de 21 km" width="1600" height="1066" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-12.jpg" alt="Corredores pasando junto a un punto de hidratación" width="1600" height="1066" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-14.jpg" alt="Corredor con audífonos y señal de paz en la ruta de 10 km" width="1600" height="1066" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1066/1600"><img src="fotos/medio-maraton-02.jpg" alt="Dos corredores del 21 km sonríen y hacen la señal de paz" width="1066" height="1600" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1200/1600"><img src="fotos/medio-maraton-09.jpg" alt="Corredor flexionando los brazos mientras grita de emoción" width="1200" height="1600" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-08.jpg" alt="Corredor con pulgar arriba al frente del grupo" width="1600" height="1066" loading="lazy" decoding="async"></li>
+      <li class="slide" style="aspect-ratio:1600/1066"><img src="fotos/medio-maraton-10.jpg" alt="Participantes caminando y sonriendo en la ruta de 10 km" width="1600" height="1066" loading="lazy" decoding="async"></li>
+    </ul>
+    <div class="car-ui">
+      <div class="car-count" id="car-n" aria-live="polite">1 de 14</div>
+      <div class="car-track" aria-hidden="true"><div class="car-fill" id="car-fill"></div></div>
+      <button class="car-btn" id="car-prev" type="button" aria-label="Foto anterior">&#8249;</button>
+      <button class="car-btn" id="car-next" type="button" aria-label="Foto siguiente">&#8250;</button>
+    </div>
     </div>
   </div>
 </section>
@@ -350,11 +444,13 @@
 <section class="block contact" id="contacto">
   <div class="wrap">
     <h2 class="wipe">Contacto</h2>
-    <p>Disponible para proyectos de edición de video, motion graphics y diseño gráfico. Referencias laborales disponibles a solicitud.</p>
+    <p>Disponible para proyectos de edición de video, motion graphics y diseño gráfico. Si necesitas referencias laborales, con gusto te las comparto.</p>
     <a class="big" href="mailto:raul261007@gmail.com">raul261007@gmail.com</a>
     <a class="big" href="tel:+524444911610">(444) 491 1610</a>
+    <a class="btn ghost" href="Raul-Rodriguez-Flores-CV.pdf" download>Descargar CV</a>
   </div>
 </section>
+</main>
 
 <footer><div class="wrap"><span class="logo foot-logo" role="img" aria-label="Logo de Raúl Rodríguez Flores"></span>© 2026 Raúl Rodríguez Flores</div></footer>
 
@@ -368,7 +464,7 @@
     if (b.dataset.thumb) b.style.backgroundImage = 'url(' + b.dataset.thumb + ')';
     b.addEventListener('click', function () {
       var f = document.createElement('iframe');
-      f.src = b.dataset.src; f.title = b.dataset.title; f.allowFullscreen = true;
+      f.src = b.dataset.src; f.referrerPolicy = 'strict-origin-when-cross-origin'; f.title = b.dataset.title; f.allowFullscreen = true;
       f.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
       b.parentNode.replaceChild(f, b);
     });
@@ -377,12 +473,18 @@
   // Reels: título y portada desde TikTok, si el navegador lo permite
   $$('.reel').forEach(function (r) {
     if (!window.fetch) return;
+    var key = 'tt:' + r.dataset.url;
+    function apply(d) {
+      if (d.title) r.querySelector('.rt').textContent = d.title;
+      var f = r.querySelector('.facade');
+      if (d.thumbnail_url && f) { f.dataset.thumb = d.thumbnail_url; f.style.backgroundImage = 'url(' + d.thumbnail_url + ')'; }
+    }
+    try { var c = JSON.parse(localStorage.getItem(key)); if (c) return apply(c); } catch (e) {}
     fetch('https://www.tiktok.com/oembed?url=' + encodeURIComponent(r.dataset.url))
       .then(function (res) { return res.json(); })
       .then(function (d) {
-        if (d.title) r.querySelector('.rt').textContent = d.title;
-        var f = r.querySelector('.facade');
-        if (d.thumbnail_url && f) f.style.backgroundImage = 'url(' + d.thumbnail_url + ')';
+        apply(d);
+        try { localStorage.setItem(key, JSON.stringify({ title: d.title, thumbnail_url: d.thumbnail_url })); } catch (e) {}
       })
       .catch(function () {});
   });
@@ -393,17 +495,47 @@
     t.addEventListener('click', function () {
       tabs.forEach(function (x) { x.setAttribute('aria-pressed', x === t ? 'true' : 'false'); });
       items.forEach(function (i) { i.hidden = !(t.dataset.f === 'todo' || i.dataset.cat === t.dataset.f); });
+      $$('.grid').forEach(function (g) { g.hidden = !g.querySelector('[data-cat]:not([hidden])'); });
     });
   });
 
+
+  // Fotografía: carrusel
+  var strip = $('#strip'), slides = $$('.slide'), prevB = $('#car-prev'), nextB = $('#car-next'), cur = 0;
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(i) {
+    i = Math.max(0, Math.min(slides.length - 1, i));
+    strip.scrollTo({ left: slides[i].offsetLeft, behavior: calm ? 'auto' : 'smooth' });
+  }
+  function sync() {
+    var x = strip.scrollLeft, best = 0, d = 1e9;
+    slides.forEach(function (sl, i) { var k = Math.abs(sl.offsetLeft - x); if (k < d) { d = k; best = i; } });
+    if (x + strip.clientWidth >= strip.scrollWidth - 2) best = slides.length - 1;
+    cur = best;
+    $('#car-n').textContent = (cur + 1) + ' de ' + slides.length;
+    $('#car-fill').style.width = ((cur + 1) / slides.length * 100) + '%';
+    prevB.disabled = x <= 2; nextB.disabled = x + strip.clientWidth >= strip.scrollWidth - 2;
+  }
+  prevB.addEventListener('click', function () { go(cur - 1); });
+  nextB.addEventListener('click', function () { go(cur + 1); });
+  slides.forEach(function (sl, i) { sl.addEventListener('click', function () { go(i); }); });
+  strip.addEventListener('keydown', function (e) {
+    if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
+  });
+  strip.addEventListener('scroll', function () { requestAnimationFrame(sync); }, { passive: true });
+  window.addEventListener('resize', sync);
+  sync();
+
   // Línea de tiempo: progreso, código de tiempo y sección activa
-  var fill = $('.fill'), tc = $('.tc'), secs = $$('[id]').filter(function (e) { return /^(inicio|trabajo|experiencia|habilidades|contacto)$/.test(e.id); });
+  var fill = $('.fill'), tc = $('.tc'), secs = $$('[id]').filter(function (e) { return /^(inicio|trabajo|experiencia|fotografia|habilidades|contacto)$/.test(e.id); });
   var links = $$('nav ul a');
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function update() {
     var d = document.documentElement, y = window.pageYOffset || d.scrollTop;
     var max = d.scrollHeight - d.clientHeight, p = max > 0 ? Math.min(1, Math.max(0, y / max)) : 0;
     fill.style.width = (p * 100) + '%';
+    document.querySelector('nav').classList.toggle('scrolled', y > 8);
     var fr = Math.round(p * 180 * 24);
     tc.textContent = '00:' + pad(Math.floor(fr / 1440)) + ':' + pad(Math.floor(fr / 24) % 60) + ':' + pad(fr % 24);
     var cur = '';
